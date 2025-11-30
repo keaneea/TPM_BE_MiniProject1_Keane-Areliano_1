@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "item": "Mie Ayam",
+    "price": 10000,
+    "category": "makanan"
+  },
+  {
+    "id": 2,
+    "item": "Teazzi",
+    "price": 40000,
+    "category": "minuman"
+  }
+]
